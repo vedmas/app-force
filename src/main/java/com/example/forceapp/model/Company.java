@@ -4,15 +4,18 @@ import jakarta.persistence.*;
 import lombok.*;
 
 @Entity
-@Table(name = "test_entities")
+@Table(name = "company")
 @Data
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
-public class TestEntity {
+public class Company {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
+    
+    @Column(nullable = false)
     private String name;
+    
     private String description;
 }
